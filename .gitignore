@@ -1,0 +1,34 @@
+旧版打包好程序/
+# ===== 打包产物（体积大，不提交）=====
+build/
+dist/
+*.exe
+*.zip
+
+# 已经打好的发布包 / 源码包（仓库里就是源码本身，不用再放一份副本）
+DeskPrefect_V1.6/
+DeskPrefect_V1.6_SourceCode/
+旧版打包好程序/
+
+# ===== 运行时生成：和这台电脑有关，不提交 =====
+config.json
+ignore.txt
+ignore.txt.bak
+instance.pid
+log/
+资源自查.txt
+git.txt
+高亮诊断.txt
+
+# ===== 自测输出（自测脚本本身要提交，结果不用）=====
+临时测试_*.txt
+
+
+# ===== 临时草稿 =====
+临时_*.txt
+临时_*.png
+临时_*.py
+
+# ===== Python 缓存 =====
+__pycache__/
+*.py[cod]

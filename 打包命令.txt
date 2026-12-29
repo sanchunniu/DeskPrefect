@@ -1,0 +1,15 @@
+python -m PyInstaller --noconfirm --onefile --windowed --name 桌面课代表 ^
+  --icon=icon.ico ^
+  --add-data "icon.ico;." --add-data "fixfolder.ico;." --add-data "settings.ico;." ^
+  --add-data "exit.ico;." --add-data "password.ico;." --add-data "complete.ico;." ^
+  --add-data "background.png;." --add-data "arrow_enter.ico;." ^
+  --add-data "说明.md;." --add-data "说明图;说明图" ^
+  --add-data "tutorial;tutorial" ^
+  --add-data "文件夹图标\ICO图标;文件夹图标\ICO图标" ^
+  "V1.6.py"
+
+:: 内置图标说明：
+::   ico 那一套（约 4.6MB）打进 exe，设置里选“内置图标”就能直接用；
+::   png 那一套有 26MB 多，打进 exe 会让启动解压变慢，所以默认不打。
+::   想要界面里用更清晰的 png，把 文件夹图标\PNG图标 文件夹放在 exe 旁边即可
+::   （软件会先看 exe 内部，再补 exe 旁边的同名目录）。
